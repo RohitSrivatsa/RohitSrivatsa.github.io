@@ -197,12 +197,6 @@
   }, { passive: true });
   window.addEventListener('hashchange', fromHash);
   window.addEventListener('resize', function () { placePlane(); placePill(); });
-  document.addEventListener('pointermove', function (e) {
-    var c = e.target.closest && e.target.closest('.card');
-    if (!c) return;
-    var r = c.getBoundingClientRect();
-    c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px');
-  });
 
   document.addEventListener('keydown', function (e) {
     if (e.altKey || e.ctrlKey || e.metaKey) return;
