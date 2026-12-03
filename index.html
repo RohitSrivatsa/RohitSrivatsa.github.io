@@ -39,7 +39,6 @@
     <a role="tab" id="t-projects" href="#projects" aria-controls="projects">Projects</a>
     <a role="tab" id="t-skills" href="#skills" aria-controls="skills">Skills</a>
     <a role="tab" id="t-education" href="#education" aria-controls="education">Education</a>
-    <a role="tab" id="t-offduty" href="#offduty" aria-controls="offduty">Off Duty</a>
     <a role="tab" id="t-contact" href="#contact" aria-controls="contact">Contact</a>
   </nav>
   <button type="button" class="mode" id="mode" aria-label="Switch to light mode" title="Light or dark mode">
@@ -466,7 +465,8 @@
   </section>
 
   <!-- 06 OFF DUTY -->
-  <section class="panel offduty" id="offduty" role="tabpanel" aria-labelledby="t-offduty" tabindex="-1" data-picker>
+  <!-- Off Duty: hidden while in progress. To restore, remove `hidden` and re-add its tab and route__fix. -->
+  <section class="panel offduty" id="offduty" role="tabpanel" aria-labelledby="t-offduty" tabindex="-1" data-picker hidden>
     <div class="offduty__body">
       <div class="split__side">
         <div class="offduty__head">
@@ -644,7 +644,6 @@
     <span class="route__fix" data-fix="projects"><i></i>PROJS</span>
     <span class="route__fix" data-fix="skills"><i></i>SKILL</span>
     <span class="route__fix" data-fix="education"><i></i>EDUCN</span>
-    <span class="route__fix" data-fix="offduty"><i></i>LAYOV</span>
     <span class="route__fix" data-fix="contact"><i></i>CNTCT</span>
   </div>
   <p class="route__leg"><span id="leg">LEG 1 OF 6</span><span class="route__hint">Swipe sideways with two fingers, or use ← →, for the next page</span></p>
